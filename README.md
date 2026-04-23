@@ -1,10 +1,10 @@
 <!-- DO NOT CLONE MY PROPERTY LIKE LAST TIME - MR FRANK OFC-->
 
-<h1 align="center"> 𝐒𝐔𝐁𝐙𝐄𝐑𝐎 𝐌𝐃 </h1>
+<h1 align="center"> fl0PPY ẞ0Ul </h1>
 
 <p align="center">
-  <a href="https://github.com/mrfrankofcc/SUBZERO-MD">
-    <img alt="SUBZERO-MD docs" height="350" src="https://files.catbox.moe/rzw7ng.jpg">
+  <a href="https://github.com/ric_cardo_zw Fl0PPY ẞ0Ul">
+    <img alt="Fl0PPY ẞ0Uldocs" height="350" src="https://files.catbox.moe/rzw7ng.jpg">
   </a>
 </p>
     
@@ -17,7 +17,7 @@
 <p align="center">
     <strong>1. FORK REPOSITORY</strong>
   <br>
-    <a href="https://github.com/mrfrankofcc/SUBZERO-MD/fork" target="_blank">
+    <a href="https://github.com/jagaban.ui/fl0PPY-MD/fork" target="_blank">
         <img alt="Fork Repo" src="https://img.shields.io/badge/Fork%20Repo-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkblue&color=darkblue"/>
     </a>
 </p>
@@ -26,7 +26,7 @@
     <strong>2. GET SESSION ID</strong>
     <br>
     <a href="https://subzero-id.onrender.com/" target="_blank">
-        <img alt="WEBSITE" src="https://img.shields.io/badge/Pair-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkred&color=darkred"/>
+        <img alt="WEBSITE" src="https://img.shields.io/badge/Pair-263773429794?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkred&color=darkred"/>
     </a>
 </p>
 
@@ -59,4 +59,4 @@
 </div>
 <center>
   
-> `POWERED BY MR FRANK OFC 🇿🇼` </center>
+> `POWERED BY ric_cardo_zw 🇿🇼` </center>
